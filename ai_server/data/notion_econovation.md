@@ -4,7 +4,8 @@ coding connected.
 > 에코노숲에서는 회원 누구나 참여해 의견을 제시할 수 있습니다!
 ## 에코노숲
 ## 2026.11.17 회의록
-Status: Not started
+참석자: 박현솔, 준현 신, 상현 이
+Status: Done
 년도: 2026
 #### 안건
 1. 홈페이지 리뉴얼
@@ -12,10 +13,22 @@ Status: Not started
 2. 기수마다 소개/깃허브,링크드인
 3. 후원사 소개
 4. 취업한 기업 라인업
-2. 서폿어스 지원금 → DEV 경품, 물품 구매
-3. 소중단 지원금 → DEV 포스터 결제 여부 확인
+2. 서폿어스 지원금 15만원 → DEV 경품, 물품 구매 
+1. https://www.coupang.com/vp/products/6792297030?vendorItemId=94965593138&sourceType=MyCoupang_thank_you_page_product_image (스탠리 텀블러, 4.4만원)
+2. https://www.coupang.com/vp/products/8758436652?itemId=25465411095&vendorItemId=92976051389&q=%EB%AC%B4%EC%84%A0+%EB%B2%84%ED%8B%B0%EC%BB%AC+%EB%A7%88%EC%9A%B0%EC%8A%A4&searchId=1356ba2d28921527&sourceType=search&rank=15&itemsCount=36&searchRank=15&traceId=mwkths15 (무선 마우스, 3.6만원)
+3. https://gift.kakao.com/product/4566488 (블루투스 스피커, 6.5만원)
+3. 소중단 지원금 → DEV 포스터 결제 여부 확인 → 추가 확인 할 예정 @박현솔 
 4. 이번주 GIST 동반 주간발표 타임라인 정하기
-5. 다음 GIST 연합 네트워킹 행사 날짜 확정
+- 17:00 ~ 17:10 에코노베이션 동아리 소개 (신준현)
+- 17:10 ~ 17:20 GIST 동아리 소개
+- 17:20 ~ 18:20 에코노베이션 주간발표 (4팀)
+- 18:20 ~ 18:30 휴식
+- 18:30 ~ 19:20 GIST 동아리 발표 (3팀)
+- 희망자에 한해서 추후 저녁 식사 이동 
+- 주간 발표 이후, 저녁 식사 인원 수요조사 공지 수요일에 올릴 예정 @준현 신 
+5. 이번주 GIST 동반 주간발표 다과 구매 (이상현)
+6. 다음 GIST 연합 네트워킹 행사 날짜 논의
+7. 디자인학과 실기고사 진행요원 - 주간발표 불참 공적으로 인정
 #### 다음 안건
 #### TODO
 ## 2026.11.10 회의록
